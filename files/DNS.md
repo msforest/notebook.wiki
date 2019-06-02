@@ -2,7 +2,7 @@
 
 **域名（Domain Names)**
 
-域名是便于人类记忆的名词，像 www.baidu.com；由 ICANN 负责管理全球域名
+域名是便于人类记忆的名词，像 `www.baidu.com`.由 ICANN 负责管理全球域名
 
 **顶级域名（Top Level Domain)**
 
