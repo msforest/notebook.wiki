@@ -22,4 +22,4 @@ Welcome to the notebook wiki!
 1. HTTP/2
 1. SSL/TLS
 1. TCP
-1. [DNS](../DNS.md)
+1. [DNS](DNS)
