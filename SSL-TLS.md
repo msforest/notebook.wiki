@@ -43,7 +43,7 @@
 
 ### 握手
 
-![SSL/TLS handshake](dist/ssl-tls-handshake.png)
+![SSL/TLS handshake](dist/ssl-tls.handshake.png)
 **Client Hello**
 
 a list of Client Version, Client Random(32-byte random number), Session ID, a list of Cipher Suites, a list of Compression Methods.
