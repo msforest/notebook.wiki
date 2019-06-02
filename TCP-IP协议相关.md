@@ -2,4 +2,4 @@
 1. http/2
 1. ssl/tls
 1. tcp
-1. [dns](tcp-ip/DNS.md)
+1. [dns](files/DNS.md)
