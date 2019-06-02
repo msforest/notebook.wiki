@@ -1,6 +1,4 @@
-> 域名系统：把人类可读的域名解析成计算可读的 ip 地址，属于应用层协议
-
-ARPA 协议：反向 dns 查询
+> 域名系统：把人类可读的域名解析成计算可读的 ip 地址，属于应用层协议。ARPA 协议：反向 dns 查询
 
 **域名（Domain Names)**
 
@@ -47,7 +45,7 @@ Mail Exchange Record
 
 ### DNS loopup
 
-xx
+![dns lookup](dist/dns.png)
 
 **PS**
 
