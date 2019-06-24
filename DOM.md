@@ -14,7 +14,7 @@ class 操作方法有：
 - remove(value)
 - toggle(value)
 
-### [style vs getComputedStyle vs currentStyle](./issues/11)
+### [style vs getComputedStyle vs currentStyle](../issues/11)
 
 css 样式定义分三种：
 
