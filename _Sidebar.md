@@ -4,7 +4,7 @@
 1. 闭包
 1. 原型(链)
 1. 模块
-1. 位操作符
+1. [位操作符](Bitwise)
 1. [事件循环](Event-Loop)
 
 ---
@@ -22,6 +22,16 @@
 **DOM**
 
 1. [DOM](DOM)
+
+---
+
+**Node.js**
+
+1. [Stream](node_stream)
+1. [Timers](node_timers)
+1. [Child Processes](node_child_process)
+1. [HTTP](node_http)
+1. [File System](node_file_system)
 
 ---
 
