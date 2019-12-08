@@ -22,6 +22,7 @@
 **DOM**
 
 1. [DOM](DOM)
+1. how browser works
 
 ---
 
@@ -37,8 +38,9 @@
 
 **react**
 
-1. 生命周期
-1. ...
+1. [生命周期](http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/)
+1. setState
+1. hook
 
 ---
 
@@ -58,8 +60,9 @@
 **TCP/IP 协议**
 
 1. HTTP/1.x
-1. HTTP/2
+1. [HTTP/2](http2)
 1. [SSL/TLS](SSL-TLS)
 1. [TCP](TCP)
 1. [DNS](DNS)
 1. [HTTP Cache](HTTP-Cache)
+1. [CORS](cors)

@@ -60,10 +60,10 @@ $ git remote set-url origin git@github.com:msforest/gitskills.git
   - start / good / bad / reset
 * git reflog
 * git gc
-* git prune
+* git prune 删除无效 commit，结合 git fsck 使用
 * git remote show origin
   - set-url --add origin xxx 添加多个仓库
-  - prune: delete the refs to branches that don't exist on the remote; same as `git fetch --prune`
+  - prune: 删除远端已经删除的分支但在本地存在的分支。 same as `git fetch --prune`
 * git clone
   - -o 修改 origin
 * git branch b1 [master^]
@@ -117,7 +117,9 @@ $ git remote set-url origin git@github.com:msforest/gitskills.git
   显示分支名和提交 ID
   - --more=4 master
 - git format-patch 生成补丁
-  - master~2..master 这里的区间是由 show-branch 得出的
+  - r1..r2 这里的区间是由 show-branch 得出的
+  - [commit sha1 id] -n
+  - r1 从指定 commit 开始生成 patch，不包含 r1
 - git am／apply 应用补丁
 
 - gitk
@@ -150,32 +152,38 @@ $ git remote set-url origin git@github.com:msforest/gitskills.git
 
   - --short
 
-- git cherry
+- git cat-file 查看 commit 的关系
+
+- git ls-tree
+
+- git fsck
+
+* git cherry [branch]
   查找没有被合并至上游的提交
-- git cherry-pick
+* git cherry-pick
   从别的地方复制 commit 到当前的分支上(从一些已存在的提交中应用更改)
 
-- git grep [msg]
+* git grep [msg]
 
   - -n 显示匹配行
   - -c 显示每个文件包含了多少行
 
-- git shortlog 列出贡献名单
+* git shortlog 列出贡献名单
 
-- git lfs
+* git lfs
   大文件存储(https://git-lfs.github.com)
 
   - git lfs install
   - git lfs tract '\*.pdf'
 
-- git bundle 打包
+* git bundle 打包
 
   - create commits.bundle master ^9a466c5 打包提交区间，并命名为 commits.bundle
   - verify commits.bundle 检查这个文件是否是一个合法的 Git 包，是否拥有共同的祖先来导入。
   - list-heads ../commits.bundle 查看包里可以导入哪些分支
   - git fetch ../commits.bundle master:other-master 取出 master 分支到我们仓库中的 other-master 分支
 
-- git hooks
+* git hooks
   hooks 存放在.git/hooks，使用 node.js 也可以写 hook，需要在文件头部添加`#!/usr/bin/env node`
 
 ## 问题

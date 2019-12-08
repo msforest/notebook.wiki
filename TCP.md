@@ -26,3 +26,21 @@
 ## Four-way Handshake (四次挥手)
 
 ![four-way handshake](dist/four-way-handshake.png)
+
+## flow control
+
+防止发送方数据过多导致接收方无法及时接收
+
+## slow start
+
+控制两端网络传输速率
+
+## head of line blocking
+
+数据丢失重传会导致阻塞
+
+**Question**
+
+- [三次握手四次挥手](https://www.cnblogs.com/zmlctt/p/3690998.html)
+- SYN 攻击
+- [tcp](https://hpbn.co/building-blocks-of-tcp/)
