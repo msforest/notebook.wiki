@@ -46,7 +46,9 @@
 
 **git**
 
-1. [git](git)
+1. [git 基础命令](git)
+1. [git rebase 理解](git-rebase)
+1. git hook
 
 ---
 

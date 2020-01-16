@@ -106,6 +106,7 @@ $ git remote set-url origin git@github.com:msforest/gitskills.git
   - --onto: `git rebase --onto master server client`取出 client 分支，找出处于 client 分支和 server 分支的共同祖先之后的修改，然后把 client 提交的 commit 以 master 为父节点，即仅仅是简单修改了 client 的父节点，还没有被 merge 到 master 分支。[page85](progit.pdf)
     `git rebase master client`将 client 的父节点修改为 master，并切换分支到 client
     **所有的变基操作，只是修改分支的父节点，并没有做 merge 操作，所以还要做合并操作**
+    ![onto](dist/git-rebase-onto.png)
 * git stash
   - show
   - save 默认暂存工作区和暂存区修改的文件，[--keep-index: 只暂存工作目录，不赞成缓存区]
