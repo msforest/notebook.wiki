@@ -5,6 +5,27 @@
 **节点之间的关系**
 ![dom relation](dist/dom-relation.png)
 
+### insertAdjacentHTML
+
+element.insertAdjacentHTML(position, text)
+
+- 'beforebegin': Before the element itself.
+- 'afterbegin': Just inside the element, before its first child.
+- 'beforeend': Just inside the element, after its last child.
+- 'afterend': After the element itself.
+
+```html
+<!-- beforebegin -->
+<element>
+  <!-- afterbegin -->
+  foo
+  <!-- beforeend -->
+</element>
+<!-- afterend -->
+```
+
+**Note**: The `beforebegin` and `afterend` positions work only if the node is in the DOM tree and has a parent element.
+
 ### classList
 
 class 操作方法有：
@@ -58,7 +79,7 @@ css 样式定义分三种：
   document.querySelector("a").currentStyle.getAttribute("width"); // 100px
 
   document.defaultView
-    .getComputedStyle(document.querySelector("a"), null)
+    .getComputedStyle(document.querySelector("a"), ":after")
     .getPropertyValue("float"); // left
   document.defaultView
     .getComputedStyle(document.querySelector("a"), null)

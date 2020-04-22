@@ -5,6 +5,7 @@ http/1.x 的问题
 - domain sharding
 - head of line blocking
 - 多个 tcp 连接
+- Header 不像 body，它不会被压缩。
 
 http2 的功能：(nghttp2 分析请求头信息)
 
@@ -36,3 +37,7 @@ http2 的功能：(nghttp2 分析请求头信息)
 - https://hpbn.co/http2
 - https://httpwg.org/specs/rfc7540.html
 - https://http2.github.io
+
+## faq
+
+- [faq](https://http2.github.io/faq/)

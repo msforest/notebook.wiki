@@ -2,10 +2,11 @@
 
 1. 作用域
 1. 闭包
-1. 原型(链)
+1. [原型(链)](prototype)
 1. 模块
 1. [位操作符](Bitwise)
 1. [事件循环](Event-Loop)
+1. [eval](js-eval)
 
 ---
 
@@ -48,6 +49,7 @@
 
 1. [git 基础命令](git)
 1. [git rebase 理解](git-rebase)
+1. git bisect
 1. git hook
 
 ---
@@ -68,3 +70,4 @@
 1. [DNS](DNS)
 1. [HTTP Cache](HTTP-Cache)
 1. [CORS](cors)
+1. [http status code](http-status-code)

@@ -84,6 +84,7 @@ pre-master secret(method of create depends on the cipher suite), Client public k
 
 - [TLS 握手](https://www.acunetix.com/blog/articles/establishing-tls-ssl-connection-part-5/)
 - [how https works](https://howhttps.works/episodes/)
+- [彻底搞懂 HTTPS 的加密机制](https://zhuanlan.zhihu.com/p/43789231)
 
 查看系统支持的加密套件清单: `openssl ciphers -v`
 
@@ -93,8 +94,10 @@ pre-master secret(method of create depends on the cipher suite), Client public k
 
 **Q1: SSL/TLS 如何提供验证**
 
-- 对于服务器身份验证，客户端使用服务器的 public-key 来加密用于计算 secret-key 的数据。只有当服务器可以使用正确的私钥解密数据时，服务器才能生成 secret-key
-- 对于客户端身份验证，服务器使用客户端证书中的 public-key 来解密客户端发送过来的数据
+- 对于服务器身份验证，客户端使用服务器的公钥来加密用于计算 secret-key 的数据。只有当服务器可以使用正确的私钥解密数据时，服务器才能生成 secret-key
+- 对于客户端身份验证，服务器使用客户端证书中的公钥来解密客户端发送过来的数据
+
+- 客户端验证：使用证书中的公钥对签名进行解密 S，和证书中协商的加密算法对证书的明文信息解析加密 T，比较 S 是否等于 T
 
 **Q2: SSL/TLS 如何保证数据完整性**
 
@@ -105,4 +108,4 @@ pre-master secret(method of create depends on the cipher suite), Client public k
 
 **Q3: SSL/TLS 如何提供加密**
 
-结合使用对称加密和非对称加密确保数据私有化，在 TLS 握手期间，协商加密算法，使用共享秘钥进行加密数据
+结合使用对称加密和非对称加密确保数据私有化，在 TLS 握手期间，使用非对称加密，协商加密算法，生成共享秘钥进行数据加密、解密
