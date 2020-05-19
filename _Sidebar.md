@@ -3,7 +3,7 @@
 1. 作用域
 1. 闭包
 1. [原型(链)](prototype)
-1. 模块
+1. [模块](module)
 1. [位操作符](Bitwise)
 1. [事件循环](Event-Loop)
 1. [eval](js-eval)
