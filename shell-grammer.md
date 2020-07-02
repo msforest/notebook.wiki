@@ -1,0 +1,245 @@
+# [shell 语法](https://shellscript.readthedocs.io/zh_CN/latest/)
+
+- **shell 命令**：即 ls/cd 等 linux 命令
+- **shell 解释器**：即 sh/bash/csh 等 shell 应用程序
+- **shell 语法**：即数据类型/变量/控制流语句/函数等编程语法
+
+## 数据类型
+
+shell 有四种数据类型
+
+- 数值型
+- 字符串型
+- 数组型
+- 列表型
+
+不存在boolean类型，true/false等同于字符串true/false
+
+### 数字操作
+
+shell 和 js 一样，都是弱类型语言，变量的类型随时都是可变的，只有在引用的那一刻解释器才能知道存储的类型。
+
+`declare -i var_name=2` 显示声明数字变量  
+`var_name=2` 隐式声明数值变量
+
+算术运算符
+
+- 加：+、+=、++
+- 减：-、-=、--
+- 乘：_、_=
+- 除：/ （不支持'/='）
+- 取余 ：%、%=
+
+if 运算符
+
+- 等于：-eq
+- 不等于：-ne
+- 小于等于：-le
+- 大于等于：-ge
+- 大于：-gt
+- 小于：-lt
+- 逻辑与：&&
+- 逻辑非：!
+- 逻辑或：||
+
+循环运算符
+
+- 等于：==
+- 不等于：!=
+- 小于等于：<=
+- 大于等于：>=
+- 大于：>
+- 小于：<
+- 逻辑与：&&
+- 逻辑非：!
+- 逻辑或：||
+
+### 字符串操作
+
+字符串存储不需要显示声明，默认存储的都是字符串类型，`var_name=hello` === `var_name="hello"`
+
+- **length** 返回字符串长度：`${#Var_Name}` (长度包括空白字符)
+- **indexOf** 字符串消除
+  - `${var#*word}`：查找`var`中自左而右第一个被`word`匹配到的串，并将此串及向左的所有内容都删除；此处为非贪婪匹配
+  - `${var##*word}`：查找`var`中自左而右最后一个被`word`匹配到的串，并将此串及向左的所有内容都删除；此处为贪婪匹配
+  - `${var%word*}`：查找`var`中自右而左第一个被`word`匹配到的串，并将此串及向右的所有内容都删除；此处为非贪婪匹配
+  - `${var%%word*}`：查找`var`中自右而左最后一个被`word`匹配到的串，并将此串及向右的所有内容都删除；此处为贪婪匹配
+- **slice** 字符串提取
+  - `${var:offset}`：自左向右偏移`offset`个字符，取余下的字串；例如：name=jerry，\${name:2}结果为 rry
+  - `${var:offset:length}`：自左向右偏移`offset`个字符，取余下的 length 个字符长度的字串。例如：`name=’hello world’ ${name:2:5}结果为llo w`
+- **replace** 字符串替换
+  - `${var/Pattern/Replaceplacement}`：以`Pattern`为模式匹配`var`中的字串，将第一次匹配到的替换为`Replaceplacement`；此处为非贪婪匹配，`Pattern`模式可参考正则表达式
+  - `${var//Pattern/Replaceplacement}`：以`Pattern`为模式匹配 var 中的字串，将全部匹配到的替换为`Replaceplacement`；此处为贪婪匹配，`Pattern`模式可参考正则表达式
+
+### 数组操作
+
+数组声明： `declare -a array`或`declare -a array=()`
+
+- **length** 返回数组长度(即有效元素的个数，不包括空元素)
+
+  - `${#Array_Name[*]}`
+  - `${#Array_Name[@]}`
+
+- **indexOf** 数组元素消除，该操作不会修改原数组元素，操作执行结果用数组来接收
+
+  - `Array_Name1=${Array_Name[*]#*word}`：功能同下
+  - `Array_Name1=${Array_Name[*]##*word}`：自左而右查找 Array_Name 数组中所有被匹配到的 word 匹配到的元素，并将所有匹配到的元素删除(并不会删除原数组中的元素)，最后返回剩余的数组元素
+  - `Array_Name1=${Array_Name[*]%word*}`：功能同下
+  - `Array_Name1=${Array_Name[*]%%word*}`：自右而左查找 Array_Name 数组中所有被匹配到的 word 匹配到的元素，并将所有匹配到的元素删除(并不会删除原数组中的元素)，最后返回剩余的数组元素
+
+- **slice** 数组元素提取，该操作不会修改原数组元素，操作执行结果用数组来接收
+
+  - `Array_Name1=${Array_Name[*]:offset}`：返回 Array_Name 数组中索引为 offset 的数组元素以及后面所有元素；其中 offset 为整型数
+  - `Array_Name1=${Array_Name[*]:offset:length}`：返回 Array_Name 数组中索引为 offset 的数值元素以及后面 length-1 个元素；其中 offset 和 length 都为整型数
+
+- **replace** 数组元素替换，该操作不会修改原数组元素，操作执行结果用数组来接收
+
+  - `Array_Name1=${Array_Name[*]/Pattern/Replaceplacement}`：功能同下
+  - `Array_Name1=${Array_Name[*]//Pattern/Replaceplacement}`：以 Pattern 为模式匹配 Array_Name 数组中的元素，将全部匹配到的替换为 Replaceplacement(不会修改原数组中的元素)，并返回全部数组元素；Pattern 模式可参考正则表达式
+
+- **push** 数组元素添加
+
+```bash
+# 可添加一个也可添加多个
+declare -a arr;
+arr+=(arg1)
+arr+=(arr2 arr3 ...)
+```
+
+### 列表类型操作
+
+## 函数
+
+### 函数定义
+
+```bash
+function fn{
+  # cmd
+}
+
+fn(){
+  #cmd
+}
+
+function fn() {
+  #cmd
+}
+```
+
+- ()与{}之间的空格可有可无
+- ()不能写入参，参数引用有特殊的定义 $1,$2,...\$n
+- 函数要先声明，再调用，否则会报错
+
+### 函数调用
+
+```bash
+fn arg1 arg2 ...
+```
+
+- 位置参数
+
+  - `$0`：和脚本位置参数一样，引用脚本名称
+  - `$1`：引用函数的第 1 个传入参数
+  - `$n`：引用函数的第 n 个传入参数
+
+- 特殊变量
+  - `$?`：引用上一条命令的执行状态返回值，状态用数字表示 `0-255`
+    - `0`：表示成功
+    - `1-255`：表示失败；其中 `1/2/127/255` 是系统预留的，写脚本时要避开与这些值重复
+  - `$$`：引用当前 shell 的 PID。除了执行 bash 命令和 shell 脚本时，`$$`不会继承父 shell 的值，其他类型的子 shell 都继承
+  - `$!`：引用最近一次执行的后台进程 PID，即运行于后台的最后一个作业的 PID
+  - `$#`：引用函数所有位置参数的个数
+  - `$*`：引用函数所有位置参数的整体，即所有参数被当做一个字符串
+  - `$@`：引用函数所有单个位置参数，即每个参数都是一个独立的字符串
+
+### 函数退出
+
+- `return [n]`：可以在函数体内的任何地方使用，表示退出整个函数；数值 n 表示函数的退出状态码
+  - 如果`return`在`function`之外，使用`[.|source] filename`此命令执行，则直接停止该执行操作，并返回给定状态码 n(如果未给定，则为 0)
+  - 如果`return`在`function`之外，使用`./filename`此命令执行，将是一个错误用法
+- `exit [n]`：可以在脚本的任何地方使用，表示退出整个脚本(即退出当前进程)；数值 n 表示脚本的退出状态码
+
+## 流程控制语句
+
+查看命令信息: `help if/case/case...`
+
+### if
+
+```bash
+if TEST_COMMANDS; then
+    COMMANDS_LIST;
+[elif TEST_COMMANDS; then
+    COMMANDS_LIST;]
+# ...
+[else
+    COMMANDS_LIST;]
+fi
+```
+
+- `TEST_COMMANDS` 测试命令后面的分号(;)必不可少
+
+### case
+
+```bash
+case WORD in
+    PATTERN1)
+        COMMANDS_LIST
+        ;;
+    PATTERN2)
+        COMMANDS_LIST
+        ;&
+    PATTERN3)
+        COMMANDS_LIST
+        ;;&
+    # ...
+esac
+```
+
+- `;;` 符号表示小分支执行完成后立即退出 case 语句
+- `;&` 符号表示继续执行下一个小分支中的 COMMANDS_LIST 部分，而无需进行匹配动作，并由此小分支的结尾符号来决定是否继续操作下一个小分句
+- `;;&` 符号表示继续向后(不止是下一个，而是一直向后)匹配小分支，如果匹配成功，则执行对应小分支中的 COMMANDS_LIST 部分，并由此小分支的结尾符号来决定是否继续向后匹配
+
+### select
+
+```bash
+select NAME [in WORDS ... ;] do
+    COMMANDS_LIST
+done
+```
+
+### for
+
+```bash
+# 结构一
+for NAME [in WORDS ... ] ; do
+        COMMANDS_LIST
+done
+
+# 结构二
+for (( exp1; exp2; exp3 )); do
+        COMMANDS_LIST
+done
+```
+
+### while
+
+```bash
+while TEST_COMMANDS_LIST; do
+        COMMANDS_LIST
+done
+```
+
+### util
+
+```bash
+until TEST_COMMANDS_LIST; do
+        COMMANDS_LIST
+done
+```
+
+### 退出命令
+
+- `continue [n]`：表示退出当前循环进入下一次循环，适用于 `for、while、until、select` 语句；n 表示退出的循环的次数，默认 n=1
+- `break [n]`：表示退出整个循环，适用于 `for、while、until、select` 语句；n 表示退出的循环层数，默认 n=1
+- `return [n]`：表示退出整个函数，适用于函数体内的 `for、while、until、select` 语句，同样也适用于函数体内的 `if、case` 语句；数值 n 表示函数的退出状态码，如果没有定义退出状态码，则函数的状态退出码为函数的最后一条命令的执行状态返回值
+- `exit [n]`：表示退出当前 shell，适用于脚本的任何地方，表示退出整个脚本；数值 n 表示脚本的退出状态码，如果没有定义退出状态码，则脚本的状态退出码为脚本的最后一条命令的执行状态返回值
