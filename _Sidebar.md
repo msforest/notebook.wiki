@@ -72,7 +72,8 @@
 1. [CORS](cors)
 1. [http status code](http-status-code)
 
-**linxu(shell)知识点**
+**linux(shell)知识点**
 
 1. [bashrc vs profile](linux-bashrc-vs-profile)
 1. [shell基本语法](shell-grammer)
+1. [shell 知识点解惑](shell-clarify)
