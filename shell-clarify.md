@@ -27,7 +27,10 @@
 
 ### ()、(())、[]、[[]]、{}
 
-[区别](https://shellscript.readthedocs.io/zh_CN/latest/1-syntax/4-operator/index.html#x04)
+[更多区别](https://shellscript.readthedocs.io/zh_CN/latest/1-syntax/4-operator/index.html#x04)
+
+- 双括号 —— 针对数字比较： 支持高级数学表达式；如幂运算(\*\*)
+- 双方括号 —— 针对字符串比较： 支持字符串的高级比较表达式；如 [ a > b ] 和 [[ a > b ]]，前者会被解析为重定向符号，若要解析正确，需加转移符'\'；后者可以正确解析大于号
 
 ### let、expr、(())
 
