@@ -62,6 +62,9 @@ shell 和 js 一样，都是弱类型语言，变量的类型随时都是可变�
 字符串存储不需要显示声明，默认存储的都是字符串类型，`var_name=hello` === `var_name="hello"`
 
 - **length** 返回字符串长度：`${#Var_Name}` (长度包括空白字符)
+- **push** 字符串相加
+  - `str+=string`
+  - `str=${str}string`
 - **indexOf** 字符串消除
   - `${var#*word}`：查找`var`中自左而右第一个被`word`匹配到的串，并将此串及向左的所有内容都删除；此处为非贪婪匹配
   - `${var##*word}`：查找`var`中自左而右最后一个被`word`匹配到的串，并将此串及向左的所有内容都删除；此处为贪婪匹配
@@ -80,34 +83,31 @@ shell 和 js 一样，都是弱类型语言，变量的类型随时都是可变�
 
 - **length** 返回数组长度(即有效元素的个数，不包括空元素)
 
-  - `${#Array_Name[*]}`
-  - `${#Array_Name[@]}`
+  - `${#array[*]}`
+  - `${#array[@]}`
+
+  去掉#号就是显示数组项
 
 - **indexOf** 数组元素消除，该操作不会修改原数组元素，操作执行结果用数组来接收
 
-  - `Array_Name1=${Array_Name[*]#*word}`：功能同下
-  - `Array_Name1=${Array_Name[*]##*word}`：自左而右查找 Array_Name 数组中所有被匹配到的 word 匹配到的元素，并将所有匹配到的元素删除(并不会删除原数组中的元素)，最后返回剩余的数组元素
-  - `Array_Name1=${Array_Name[*]%word*}`：功能同下
-  - `Array_Name1=${Array_Name[*]%%word*}`：自右而左查找 Array_Name 数组中所有被匹配到的 word 匹配到的元素，并将所有匹配到的元素删除(并不会删除原数组中的元素)，最后返回剩余的数组元素
+  - `array1=${array[*]#*word}`：功能同下
+  - `array1=${array[*]##*word}`：自左而右查找 array 数组中所有被匹配到的 word 匹配到的元素，并将所有匹配到的元素删除(并不会删除原数组中的元素)，最后返回剩余的数组元素
+  - `array1=${array[*]%word*}`：功能同下
+  - `array1=${array[*]%%word*}`：自右而左查找 array 数组中所有被匹配到的 word 匹配到的元素，并将所有匹配到的元素删除(并不会删除原数组中的元素)，最后返回剩余的数组元素
 
 - **slice** 数组元素提取，该操作不会修改原数组元素，操作执行结果用数组来接收
 
-  - `Array_Name1=${Array_Name[*]:offset}`：返回 Array_Name 数组中索引为 offset 的数组元素以及后面所有元素；其中 offset 为整型数
-  - `Array_Name1=${Array_Name[*]:offset:length}`：返回 Array_Name 数组中索引为 offset 的数值元素以及后面 length-1 个元素；其中 offset 和 length 都为整型数
+  - `array1=${array[*]:offset}`：返回 array 数组中索引为 offset 的数组元素以及后面所有元素；其中 offset 为整型数
+  - `array1=${array[*]:offset:length}`：返回 array 数组中索引为 offset 的数值元素以及后面 length-1 个元素；其中 offset 和 length 都为整型数
 
 - **replace** 数组元素替换，该操作不会修改原数组元素，操作执行结果用数组来接收
 
-  - `Array_Name1=${Array_Name[*]/Pattern/Replaceplacement}`：功能同下
-  - `Array_Name1=${Array_Name[*]//Pattern/Replaceplacement}`：以 Pattern 为模式匹配 Array_Name 数组中的元素，将全部匹配到的替换为 Replaceplacement(不会修改原数组中的元素)，并返回全部数组元素；Pattern 模式可参考正则表达式
+  - `array1=${array[*]/Pattern/Replaceplacement}`：功能同下
+  - `array1=${array[*]//Pattern/Replaceplacement}`：以 Pattern 为模式匹配 array 数组中的元素，将全部匹配到的替换为 Replaceplacement(不会修改原数组中的元素)，并返回全部数组元素；Pattern 模式可参考正则表达式
+  - `array[n]=arg`: 替换索引为 n 的元素
 
 - **push** 数组元素添加
-
-```bash
-# 可添加一个也可添加多个
-declare -a arr;
-arr+=(arg1)
-arr+=(arr2 arr3 ...)
-```
+  - `array+=(item ...)`: 可添加一个也可添加多个
 
 ### 列表类型操作
 
@@ -154,6 +154,13 @@ fn arg1 arg2 ...
   - `$#`：引用函数所有位置参数的个数
   - `$*`：引用函数所有位置参数的整体，即所有参数被当做一个字符串
   - `$@`：引用函数所有单个位置参数，即每个参数都是一个独立的字符串
+
+上一条命令错误不会阻止后面的命令执行，即每条命令都是独立的
+
+- 参数移动(shift)  
+  在使用 shift 命令时，默认情况下它会将每个参数变量向左移动一个位置。所以，变量$3 的值会移到$2 中，变量$2的值会移到$1 中，而变量$1的值则会被删除(注意，变量$0 的值，也 就是程序名，不会改变)。
+
+函数选项处理函数`getopt、getopts`
 
 ### 函数退出
 
