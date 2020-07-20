@@ -1,3 +1,29 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [shell 语法](#shell-%E8%AF%AD%E6%B3%95)
+  - [数据类型](#%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
+    - [数字操作](#%E6%95%B0%E5%AD%97%E6%93%8D%E4%BD%9C)
+    - [字符串操作](#%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%93%8D%E4%BD%9C)
+    - [数组操作](#%E6%95%B0%E7%BB%84%E6%93%8D%E4%BD%9C)
+    - [列表类型操作](#%E5%88%97%E8%A1%A8%E7%B1%BB%E5%9E%8B%E6%93%8D%E4%BD%9C)
+  - [函数](#%E5%87%BD%E6%95%B0)
+    - [函数定义](#%E5%87%BD%E6%95%B0%E5%AE%9A%E4%B9%89)
+    - [函数调用](#%E5%87%BD%E6%95%B0%E8%B0%83%E7%94%A8)
+    - [函数退出](#%E5%87%BD%E6%95%B0%E9%80%80%E5%87%BA)
+    - [函数作用域](#%E5%87%BD%E6%95%B0%E4%BD%9C%E7%94%A8%E5%9F%9F)
+  - [流程控制语句](#%E6%B5%81%E7%A8%8B%E6%8E%A7%E5%88%B6%E8%AF%AD%E5%8F%A5)
+    - [if](#if)
+    - [case](#case)
+    - [select](#select)
+    - [for](#for)
+    - [while](#while)
+    - [util](#util)
+    - [退出命令](#%E9%80%80%E5%87%BA%E5%91%BD%E4%BB%A4)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # [shell 语法](https://shellscript.readthedocs.io/zh_CN/latest/)
 
 - **shell 命令**：即 ls/cd 等 linux 命令
@@ -83,8 +109,8 @@ shell 和 js 一样，都是弱类型语言，变量的类型随时都是可变�
 - `<`：小于
 - `==`：等于，等值比较
 - `=~`：左侧是字符串，右侧是一个模式，判断左侧的字符串能否被右侧的模式所匹配：但是必须在[[]]中执行模式匹配。模式中可以使用行首、行尾锚定符，但是模式不要加引号，有时候可能不需要转义
-- `!=`，<>：不等于
-- `-n`: 判断字符串是否不空，不空为真，空则为假
+- `!=，<>`：不等于
+- `-n`：判断字符串是否不空，不空为真，空则为假
 - `-z`：判断字符串是否为空，空则为真，不空则假
 
 ### 数组操作
