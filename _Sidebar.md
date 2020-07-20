@@ -75,6 +75,7 @@
 **linux(shell)知识点**
 
 1. [bashrc vs profile](linux-bashrc-vs-profile)
+1. [vim](linux-vim)
 1. [shell基本语法](shell-grammer)
 1. [shell 知识点解惑](shell-clarify)
 1. [shell命令](linux-shell)
