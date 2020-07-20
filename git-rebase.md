@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [无参数](#%E6%97%A0%E5%8F%82%E6%95%B0)
+- [参数 i](#%E5%8F%82%E6%95%B0-i)
+- [参数 onto](#%E5%8F%82%E6%95%B0-onto)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 **作用**
 
 - 能使 log 日志变得干净、整洁 —— 无参数

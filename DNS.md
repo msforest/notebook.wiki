@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [DNS loopup](#dns-loopup)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > 域名系统：把人类可读的域名解析成计算可读的 ip 地址，属于应用层协议。ARPA 协议：反向 dns 查询
 
 **域名（Domain Names)**

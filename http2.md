@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [http2 upgrade](#http2-upgrade)
+- [header compression and decompression](#header-compression-and-decompression)
+- [stream and multiplexing](#stream-and-multiplexing)
+  - [flow control](#flow-control)
+  - [request prioritization](#request-prioritization)
+- [server push](#server-push)
+- [faq](#faq)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 **知识点**
 
 http/1.x 的问题

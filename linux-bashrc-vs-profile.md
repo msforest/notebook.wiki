@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [bashrc vs profile](#bashrc-vs-profile)
+  - [作用](#%E4%BD%9C%E7%94%A8)
+  - [login shell / non-login shell不同点](#login-shell--non-login-shell%E4%B8%8D%E5%90%8C%E7%82%B9)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # bashrc vs profile
 
 ## 作用

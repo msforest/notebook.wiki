@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [参数](#%E5%8F%82%E6%95%B0)
+- [作用域](#%E4%BD%9C%E7%94%A8%E5%9F%9F)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 从入门以来，大家就一直说不要使用 eval 这邪恶的东西，然后我就信了（后面就没有去认真了解它），还是太年轻了；殊不知，这东西是非常好的东西，今天就来聊聊这“可恶”的东东；知己知彼，方能为我所用。
 
 首先来了解一下，大家为啥这么反感 eval；

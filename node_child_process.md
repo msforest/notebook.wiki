@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [exec(command[, options][, callback])](#execcommand-options-callback)
+- [execFile(file[, args][, options][, callback])](#execfilefile-args-options-callback)
+- [fork(modulePath[, args][, options])](#forkmodulepath-args-options)
+- [spawn(command[, args][, options])](#spawncommand-args-options)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > 模拟终端处理命令行的功能，便于 js 统一编码，而不再需要写 shell 脚本来执行命令
 
 **预习概念**

@@ -1,3 +1,16 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Cache - Expires/Cache-Control/Etag/Last-Modified/Pragma](#cache---expirescache-controletaglast-modifiedpragma)
+  - [Expires](#expires)
+  - [Cache-Control](#cache-control)
+  - [Etag/If-None-Match/If-Match](#etagif-none-matchif-match)
+  - [Last-Modifed/If-Modified-Since/If-Unmodified-Since](#last-modifedif-modified-sinceif-unmodified-since)
+  - [Pragma](#pragma)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Cache - Expires/Cache-Control/Etag/Last-Modified/Pragma
 
 ## Expires

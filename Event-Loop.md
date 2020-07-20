@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Node.js 的事件循环](#nodejs-%E7%9A%84%E4%BA%8B%E4%BB%B6%E5%BE%AA%E7%8E%AF)
+- [浏览器的事件循环](#%E6%B5%8F%E8%A7%88%E5%99%A8%E7%9A%84%E4%BA%8B%E4%BB%B6%E5%BE%AA%E7%8E%AF)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 大家都知道 js 是单进程单线程模式，既减少了多线程上下文切换的开销，又降低了复杂场景的难度。但是 js 并不因为单线程，性能有所下降；相反，js 使用事件循环实现类似并发的操作，我们把它叫做“异步”
 
 **预习概念**

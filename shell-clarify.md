@@ -1,4 +1,24 @@
-# shell 盲区知识点
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [shell 知识误区](#shell-%E7%9F%A5%E8%AF%86%E8%AF%AF%E5%8C%BA)
+    - [单引号、双引号、反引号](#%E5%8D%95%E5%BC%95%E5%8F%B7%E5%8F%8C%E5%BC%95%E5%8F%B7%E5%8F%8D%E5%BC%95%E5%8F%B7)
+    - [小括号、大括号](#%E5%B0%8F%E6%8B%AC%E5%8F%B7%E5%A4%A7%E6%8B%AC%E5%8F%B7)
+    - [``、$()、${}、$、$(())](#)
+    - [()、(())、[]、[[]]、{}](#)
+    - [let、expr、(())](#letexpr)
+    - [.、source、./、bash、sh](#sourcebashsh)
+    - [return、exit](#returnexit)
+    - [fork、exec、source(.)](#forkexecsource)
+    - [halt、poweroff、reboot、shutdown](#haltpoweroffrebootshutdown)
+    - [mtime、ctime、atime](#mtimectimeatime)
+    - [符号链接、硬链接](#%E7%AC%A6%E5%8F%B7%E9%93%BE%E6%8E%A5%E7%A1%AC%E9%93%BE%E6%8E%A5)
+    - [env、set、export](#envsetexport)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# shell 知识误区
 
 ### 单引号、双引号、反引号
 

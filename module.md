@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [es module vs node module](#es-module-vs-node-module)
+- [import() vs require.ensure](#import-vs-requireensure)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## es module vs node module
 
 | -        | es module          | node module          |

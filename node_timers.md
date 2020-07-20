@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Timeout(由 setTimeout 和 setInterval 返回)](#timeout%E7%94%B1-settimeout-%E5%92%8C-setinterval-%E8%BF%94%E5%9B%9E)
+- [Immediate(node.js 独有，由 SetImmediate 返回)](#immediatenodejs-%E7%8B%AC%E6%9C%89%E7%94%B1-setimmediate-%E8%BF%94%E5%9B%9E)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > 模拟与浏览器等同功能的定时器(setTimeout/setInterval)
 
 **预习概念**

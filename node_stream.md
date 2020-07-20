@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Types of Streams](#types-of-streams)
+  - [Writeable](#writeable)
+  - [Readable](#readable)
+  - [Duplex](#duplex)
+  - [Transform](#transform)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 **预习概念**
 
 - [Buffer](https://nodejs.org/dist/latest-v12.x/docs/api/stream.html#stream_buffering)

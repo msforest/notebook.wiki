@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Three-Way Handshake（三次握手）](#three-way-handshake%E4%B8%89%E6%AC%A1%E6%8F%A1%E6%89%8B)
+- [Four-way Handshake (四次挥手)](#four-way-handshake-%E5%9B%9B%E6%AC%A1%E6%8C%A5%E6%89%8B)
+- [flow control](#flow-control)
+- [slow start](#slow-start)
+- [head of line blocking](#head-of-line-blocking)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > 特点: 丢失数据重传、按序发送、拥塞控制和避免、数据完整性。
 
 ## Three-Way Handshake（三次握手）

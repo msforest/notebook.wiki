@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [简单请求](#%E7%AE%80%E5%8D%95%E8%AF%B7%E6%B1%82)
+- [预检请求](#%E9%A2%84%E6%A3%80%E8%AF%B7%E6%B1%82)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 CORS，也叫跨域资源共享，是浏览器的一种安全策略（curl/wget 没有），表示当一个资源从当前资源域名访问另外一个资源域名时，浏览器会发起跨域请求；仅针对脚本限制，而 img 标签是不受限制的
 
 **预习概念**

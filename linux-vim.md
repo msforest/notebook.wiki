@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [vim](#vim)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # vim
 
 mac 终端键入`vimtutor`即可进入入门教程

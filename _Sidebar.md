@@ -77,6 +77,6 @@
 1. [bashrc vs profile](linux-bashrc-vs-profile)
 1. [vim](linux-vim)
 1. [shell基本语法](shell-grammer)
-1. [shell 知识点解惑](shell-clarify)
+1. [shell 知识误区](shell-clarify)
 1. [shell命令](linux-shell)
 1. [鸟哥的Linux私房菜：基础学习篇](vbird-linux-basic-4e)

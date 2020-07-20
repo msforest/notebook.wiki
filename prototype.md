@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [\_\_proto\_\_ vs prototype](#%5C_%5C_proto%5C_%5C_-vs-prototype)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 **区别**
 
 原型链是基于原型实现的，多个原型连着一起就形成了原型链；而原型既是一个很隐秘的东西，又是一个很大众的东西。隐秘是因为它在代码中看不见、摸不着，没法直接通过原型的点运算符得到；大众是因为在 js 中到处可见，如 toString/call/apply/push/concat 等等，这些方法都从原型上来的。

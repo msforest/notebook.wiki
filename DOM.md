@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [文档对象模型 (DOM)](#%E6%96%87%E6%A1%A3%E5%AF%B9%E8%B1%A1%E6%A8%A1%E5%9E%8B-dom)
+  - [insertAdjacentHTML](#insertadjacenthtml)
+  - [classList](#classlist)
+  - [style vs getComputedStyle vs currentStyle](#style-vs-getcomputedstyle-vs-currentstyle)
+- [document vs document.documentElement vs node.ownerDocument vs node.ownerDocument.defaultView vs window vs document.defaultView](#document-vs-documentdocumentelement-vs-nodeownerdocument-vs-nodeownerdocumentdefaultview-vs-window-vs-documentdefaultview)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## 文档对象模型 (DOM)
 
 文档对象模型 (DOM) 将 web 页面与脚本连接起来。用一个逻辑树表示一个文档（document），节点用文档元素表示，每个节点有自己的特性（attribute）、方法和节点之间的关系。

@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [对称加密 vs 非对称加密](#%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86-vs-%E9%9D%9E%E5%AF%B9%E7%A7%B0%E5%8A%A0%E5%AF%86)
+- [公开密钥加密技术(public key infrastructure, PKI)](#%E5%85%AC%E5%BC%80%E5%AF%86%E9%92%A5%E5%8A%A0%E5%AF%86%E6%8A%80%E6%9C%AFpublic-key-infrastructure-pki)
+- [握手](#%E6%8F%A1%E6%89%8B)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 > 特点：加密、验证、完整性
 
 ---

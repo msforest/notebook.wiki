@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [学习资料](#%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99)
+- [git 配置文件](#git-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
+- [问题](#%E9%97%AE%E9%A2%98)
+- [使用 gist](#%E4%BD%BF%E7%94%A8-gist)
+  - [gistup](#gistup)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## 学习资料
 
 > [tutorials](https://www.atlassian.com/git/tutorials)  
