@@ -50,7 +50,8 @@
 1. [git 基础命令](git)
 1. [git rebase 理解](git-rebase)
 1. git bisect
-1. git hook
+1. [git commit](git-commit)
+1. [git hook](git-hook)
 
 ---
 
