@@ -81,3 +81,4 @@
 1. [shell 知识误区](shell-clarify)
 1. [shell命令](linux-shell)
 1. [鸟哥的Linux私房菜：基础学习篇](vbird-linux-basic-4e)
+1. [sudo vs su](sudo-vs-su)
